@@ -1,0 +1,11 @@
+flask
+python-dotenv
+supabase
+sentence-transformers
+joblib
+pandas
+numpy
+xgboost
+PyPDF2
+python-jose[cryptography]
+together

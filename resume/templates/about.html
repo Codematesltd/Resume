@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Resume Checker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .font-josefin { font-family: 'Josefin Sans', sans-serif; }
+        .font-dm { font-family: 'DM Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-purple-100 to-green-50 font-dm min-h-screen">
+    <!-- Navigation Bar -->
+    <header class="flex justify-between items-center px-6 py-4 bg-purple-100/70 backdrop-blur-sm shadow-sm">
+        <div class="flex items-center space-x-1">
+            <a href="/" class="flex items-center space-x-1">
+                <img src="https://enhancv.com/favicon.ico" alt="Logo" class="w-5 h-5" />
+                <span class="text-black font-bold font-josefin">Enhancv</span>
+            </a>
+        </div>
+        <nav class="hidden md:flex space-x-6 text-sm text-black">
+            <a href="/" class="hover:text-green-400">Home</a>
+            <a href="/about" class="hover:text-green-400 font-bold">About</a>
+            <a href="/contact" class="hover:text-green-400">Contact</a>
+        </nav>
+        <div class="flex items-center space-x-2">
+            {% if username %}
+                <span class="text-black text-sm">Hello, {{ username }}</span>
+                <a href="{{ url_for('logout') }}" class="px-4 py-1 bg-red-500 text-white rounded-lg hover:bg-red-600 transition text-sm">Logout</a>
+            {% else %}
+                <a href="/login" class="border border-purple-500 text-black px-3 py-1 rounded text-sm hover:bg-purple-50 font-dm">Sign in</a>
+                <a href="/get-started" class="bg-green-400 text-black px-4 py-1 text-sm rounded hover:bg-green-500 font-dm">Get Started</a>
+            {% endif %}
+        </div>
+    </header>
+
+    <div class="container mx-auto px-6 py-12">
+        <div class="bg-white/70 backdrop-blur-sm p-8 rounded-lg shadow-lg">
+            <h1 class="text-3xl font-bold text-black mb-6 font-josefin">About Us</h1>
+            <div class="space-y-4 text-black">
+                <p>We are dedicated to helping job seekers create perfect resumes that stand out and get noticed by employers.</p>
+                <p>Our AI-powered resume checker analyzes your resume across multiple parameters to ensure it meets industry standards and ATS requirements.</p>
+                <h2 class="text-xl font-bold mt-6 mb-4 font-josefin">Our Mission</h2>
+                <p>To empower job seekers with tools and insights that help them create winning resumes and advance their careers.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

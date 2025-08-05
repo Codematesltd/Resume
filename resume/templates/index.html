@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Checker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+      .font-josefin { font-family: 'Josefin Sans', sans-serif; }
+      .font-dm { font-family: 'DM Sans', sans-serif; }
+      .font-ranade { font-family: 'Ranade', sans-serif; }
+    </style>
+  </head>
+  <body class="bg-gradient-to-br from-purple-100 to-green-50 font-dm">
+    <!-- Navigation Bar -->
+    <header class="flex justify-between items-center px-6 py-4 bg-purple-100/70 backdrop-blur-sm shadow-sm">
+        <div class="flex items-center space-x-1">
+            <a href="/" class="flex items-center space-x-1">
+                <img src="https://enhancv.com/favicon.ico" alt="Logo" class="w-5 h-5" />
+                <span class="text-black font-bold font-josefin">Enhancv</span>
+            </a>
+        </div>
+        <nav class="hidden md:flex space-x-6 text-sm text-black">
+            <a href="/" class="hover:text-green-400 font-bold">Home</a>
+            <a href="/about" class="hover:text-green-400">About</a>
+            <a href="/contact" class="hover:text-green-400">Contact</a>
+        </nav>
+        <div class="flex items-center space-x-2">
+            {% if username %}
+                <span class="text-black text-sm">Hello, {{ username }}</span>
+                <a href="{{ url_for('logout') }}" class="px-4 py-1 bg-red-500 text-white rounded-lg hover:bg-red-600 transition text-sm">Logout</a>
+            {% else %}
+                <a href="/login" class="border border-purple-500 text-black px-3 py-1 rounded text-sm hover:bg-purple-50 font-dm">Sign in</a>
+                <a href="/signup" class="bg-green-400 text-black px-4 py-1 text-sm rounded hover:bg-green-500 font-dm">Get Started</a>
+            {% endif %}
+        </div>
+    </header>
+
+    <!-- Main Section -->
+    <section class="px-6 md:px-20 mt-10">
+      <div class="flex flex-col-reverse lg:flex-row items-center justify-between gap-12">
+        <!-- Left Text Content -->
+        <div class="flex-1 bg-white/70 backdrop-blur-sm p-8 rounded-lg shadow-lg">
+          <h2 class="text-sm uppercase text-black font-semibold tracking-wide font-josefin">
+            Resume Checker
+          </h2>
+          <h1 class="text-3xl sm:text-4xl font-bold text-black mt-2 font-josefin">
+            Is your resume good enough?
+          </h1>
+          <p class="mt-4 text-black text-sm font-dm">
+            A free and fast AI resume checker doing 16 crucial checks to ensure your resume
+            is ready to perform and get you interview callbacks.
+          </p>
+
+          <!-- Upload Box -->
+          <div class="mt-6 p-4 border-2 border-dotted border-green-400 bg-purple-50/50 rounded-lg text-center">
+            <p class="text-sm text-black font-dm">Drop your resume here or choose a file.<br />PDF & DOCX only. Max 2MB file size.</p>
+            <a href="/signup"><button class="mt-3 px-4 py-1 bg-green-400 text-black text-sm rounded hover:bg-green-500 font-josefin">
+              Upload Your Resume
+            </button></a>
+            <p class="mt-1 text-xs text-black font-dm">🔒 Privacy guaranteed</p>
+          </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="flex-1 flex justify-center">
+          <img
+            src="https://cdn.enhancv.com/assets/resume-checker.png"
+            alt="Resume Checker UI"
+            class="w-full max-w-md"
+          />
+        </div>
+      </div>
+
+      <!-- Features Section -->
+      <div class="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+        <!-- Image Block -->
+        <div class="flex justify-center bg-white/70 backdrop-blur-sm p-6 rounded-lg shadow-lg">
+          <img
+            src="https://cdn.enhancv.com/assets/ats-breakdown.png"
+            alt="ATS system"
+            class="w-full max-w-md"
+          />
+        </div>
+
+        <!-- Textual Content -->
+        <div class="bg-white/70 backdrop-blur-sm p-8 rounded-lg shadow-lg">
+          <h2 class="text-lg font-semibold text-black font-josefin">
+            Enhancv's Resume Checker forms its ATS score with a two-tier system
+          </h2>
+          <p class="text-sm text-black mt-3 font-dm">
+            When you're applying for a job, there's a high chance your resume will be
+            screened through an applicant tracking system way before it finds its way
+            on a recruiter’s screen. ATS helps hiring managers find the right candidates
+            by searching for keywords and adding the resume to a database.
+          </p>
+          <p class="text-sm text-black mt-2 font-dm">
+            That’s why the success of your resume is highly dependent on how optimized
+            your resume is for the job you’re applying for, the resume template you’re using,
+            and what skills and keywords you have included.
+          </p>
+
+          <!-- Bullet 1 -->
+          <div class="mt-6 flex items-start gap-3">
+            <div class="bg-green-100 text-black rounded-full px-2 py-1 text-xs font-semibold font-josefin">1</div>
+            <div>
+              <h4 class="text-sm font-semibold text-black font-josefin">
+                The proportion of content we can interpret
+              </h4>
+              <p class="text-sm text-black mt-1 font-dm">
+                Similar to an ATS, we analyze and attempt to comprehend your resume.
+                The greater our understanding of your resume, the more effectively
+                it aligns with a company’s ATS.
+              </p>
+            </div>
+          </div>
+
+          <!-- Bullet 2 -->
+          <div class="mt-4 flex items-start gap-3">
+            <div class="bg-green-100 text-black rounded-full px-2 py-1 text-xs font-semibold font-josefin">2</div>
+            <div>
+              <h4 class="text-sm font-semibold text-black font-josefin">
+                What our checker identifies
+              </h4>
+              <p class="text-sm text-black mt-1 font-dm">
+                Although an ATS doesn’t look for spelling mistakes and poorly crafted content,
+                recruitment managers certainly do. The second part of our score is based
+                on the quantifiable achievements you have in your resume and the quality
+                of the written content.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

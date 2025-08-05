@@ -1,0 +1,501 @@
+skills,education_level,years_experience,past_companies,certifications,projects_count,relevant_keywords,job_applied_for,shortlisted
+"Flask, Data Analysis, Django, HTML, AWS, React",PhD,5.8,2,2,6,"React, AWS",Data Scientist,1
+"JavaScript, Python, Excel, Azure, Node.js",B.Tech,1.7,1,2,6,"Azure, Node.js",ML Engineer,1
+"JavaScript, React, Machine Learning, Flask, CSS, Java",MBA,6.8,0,1,4,"Java, JavaScript",Data Scientist,0
+"Docker, Flask, JavaScript, Python, C++, Django",M.Tech,6.6,5,3,7,"Docker, Flask",Web Developer,1
+"CSS, Python, Node.js",PhD,7.8,1,2,5,"Node.js, Python",Web Developer,1
+"CSS, JavaScript, Node.js, Flask, Deep Learning, Machine Learning",B.Tech,8.7,2,3,7,"Flask, Deep Learning",ML Engineer,0
+"React, CSS, Java",B.Sc,9.4,2,2,8,"CSS, Java",Data Scientist,1
+"JavaScript, Node.js, AWS",PhD,9.9,0,2,7,"JavaScript, Node.js",ML Engineer,0
+"JavaScript, Deep Learning, Docker, Java, Kubernetes",PhD,8.2,5,2,6,"JavaScript, Kubernetes",Data Scientist,0
+"Node.js, React, Python, Kubernetes, Deep Learning",B.Tech,8.0,5,1,1,"Node.js, React",Web Developer,0
+"Machine Learning, Deep Learning, CSS",B.Tech,8.9,3,3,8,"Deep Learning, Machine Learning",ML Engineer,1
+"AWS, Flask, Docker",M.Sc,9.9,3,3,2,"Flask, Docker",ML Engineer,0
+"Kubernetes, Azure, Data Analysis, Java, SQL, Deep Learning",B.Tech,9.9,2,1,9,"Kubernetes, Azure",Web Developer,0
+"React, Data Analysis, Machine Learning, CSS, Docker",M.Tech,2.4,3,1,5,"Data Analysis, CSS",Backend Engineer,0
+"CSS, Deep Learning, HTML, JavaScript, Kubernetes, Data Analysis",M.Tech,5.5,1,3,4,"HTML, JavaScript",DevOps Engineer,1
+"Python, GCP, HTML, Kubernetes, Node.js, Docker",M.Tech,9.6,2,0,1,"HTML, Python",Backend Engineer,1
+"Docker, CSS, Excel, Flask, GCP",B.Sc,4.1,5,1,7,"Docker, CSS",Data Scientist,0
+"Azure, Django, SQL, CSS",M.Tech,3.3,3,1,2,"Django, Azure",Backend Engineer,0
+"SQL, Python, React, AWS, JavaScript",M.Sc,2.7,0,1,8,"JavaScript, Python",Web Developer,1
+"Java, Python, SQL, Kubernetes, React, GCP",MBA,6.5,4,2,1,"Java, SQL",Web Developer,0
+"React, Azure, Node.js, CSS, SQL",B.Sc,5.3,0,0,4,"CSS, React",Data Scientist,0
+"C++, Kubernetes, SQL, CSS",B.Tech,4.0,3,2,3,"SQL, C++",ML Engineer,0
+"Excel, Python, Node.js",MBA,4.9,4,0,4,"Node.js, Python",Web Developer,1
+"Node.js, AWS, Deep Learning, JavaScript",MBA,6.3,4,3,4,"AWS, JavaScript",ML Engineer,0
+"Flask, Kubernetes, GCP",MBA,8.4,1,2,6,"Kubernetes, GCP",Web Developer,0
+"React, Azure, Flask, C++, CSS",MBA,8.4,5,0,5,"C++, Azure",DevOps Engineer,0
+"Django, Python, Flask, GCP",M.Tech,6.6,1,3,3,"Django, Python",Web Developer,1
+"Python, GCP, Azure, Django",PhD,3.5,4,2,10,"GCP, Python",ML Engineer,0
+"Python, HTML, C++, Java, Flask",B.Sc,9.9,1,3,3,"C++, Flask",Data Scientist,0
+"Python, Azure, Deep Learning, Data Analysis, CSS, GCP",B.Tech,2.0,5,2,9,"Deep Learning, Python",Data Scientist,0
+"CSS, HTML, React",B.Tech,4.4,3,3,8,"CSS, HTML",Backend Engineer,0
+"Docker, AWS, Deep Learning, Excel",M.Sc,4.5,2,1,5,"Excel, Deep Learning",ML Engineer,0
+"HTML, CSS, SQL",B.Sc,8.9,4,2,2,"HTML, CSS",Backend Engineer,0
+"Python, GCP, SQL, C++, AWS, Deep Learning",MBA,4.7,4,2,4,"Deep Learning, GCP",Data Scientist,1
+"JavaScript, Python, Excel",MBA,8.9,0,3,7,"Excel, JavaScript",DevOps Engineer,0
+"Deep Learning, GCP, HTML, Docker",PhD,4.4,1,0,10,"HTML, Deep Learning",Web Developer,1
+"Flask, Machine Learning, Java",M.Sc,3.2,1,1,7,"Machine Learning, Java",Backend Engineer,0
+"Machine Learning, Node.js, Azure, Django, Deep Learning, Java",B.Sc,0.7,2,1,8,"Deep Learning, Node.js",DevOps Engineer,1
+"Node.js, CSS, Machine Learning",M.Sc,8.1,1,2,8,"Node.js, CSS",ML Engineer,0
+"React, GCP, AWS",B.Sc,1.3,5,0,2,"GCP, AWS",Web Developer,1
+"React, Deep Learning, Data Analysis, Flask, Kubernetes, JavaScript",B.Tech,8.8,1,2,7,"React, JavaScript",DevOps Engineer,1
+"GCP, Machine Learning, Java, C++, CSS, Node.js",B.Sc,3.9,2,2,9,"GCP, Node.js",ML Engineer,0
+"SQL, JavaScript, Kubernetes, Machine Learning",MBA,6.6,2,1,5,"JavaScript, SQL",ML Engineer,1
+"Kubernetes, GCP, Python, C++",M.Tech,9.4,2,2,7,"GCP, Kubernetes",Backend Engineer,0
+"Azure, Java, Django",M.Sc,0.8,1,2,8,"Java, Django",DevOps Engineer,0
+"Azure, GCP, C++, Docker",M.Tech,5.5,4,0,2,"Docker, GCP",DevOps Engineer,1
+"Node.js, HTML, Data Analysis, Machine Learning, Kubernetes",M.Sc,9.5,0,1,6,"Kubernetes, Node.js",DevOps Engineer,0
+"AWS, Azure, Deep Learning",B.Tech,1.2,2,1,6,"Deep Learning, AWS",Backend Engineer,0
+"JavaScript, Excel, GCP, HTML, React",M.Tech,10.0,1,1,9,"GCP, JavaScript",Web Developer,0
+"Java, GCP, AWS, Deep Learning",M.Tech,0.8,0,0,7,"Java, GCP",ML Engineer,0
+"HTML, Machine Learning, Kubernetes, Excel, Data Analysis, Python",MBA,7.4,5,1,3,"Excel, Python",DevOps Engineer,0
+"Machine Learning, CSS, React, SQL, AWS",M.Tech,2.2,1,1,3,"CSS, Machine Learning",ML Engineer,0
+"Flask, Java, Python, Excel, SQL",MBA,3.9,2,1,10,"SQL, Flask",Data Scientist,0
+"React, Excel, CSS",PhD,0.6,0,0,7,"Excel, CSS",ML Engineer,1
+"Machine Learning, CSS, SQL",B.Sc,9.2,2,2,3,"CSS, SQL",Data Scientist,0
+"Node.js, CSS, Django, Excel, Docker",MBA,0.3,4,2,9,"Docker, Node.js",Backend Engineer,0
+"AWS, Deep Learning, Machine Learning, Python, Flask",PhD,0.4,3,2,3,"Flask, Machine Learning",ML Engineer,0
+"React, Java, Excel, CSS, Django",MBA,1.7,3,2,6,"React, CSS",Web Developer,0
+"AWS, Machine Learning, Deep Learning, Kubernetes, Python",M.Tech,9.7,4,0,6,"Kubernetes, Machine Learning",Data Scientist,0
+"GCP, JavaScript, Azure, SQL, Python, Docker",B.Sc,9.8,1,3,2,"JavaScript, Python",DevOps Engineer,0
+"React, Node.js, JavaScript, Java, C++",M.Tech,5.2,0,2,9,"C++, Java",ML Engineer,0
+"Django, CSS, Python",M.Tech,9.1,5,2,5,"Django, Python",Backend Engineer,0
+"CSS, React, SQL, Flask",B.Tech,7.8,4,3,5,"Flask, React",Data Scientist,1
+"CSS, Deep Learning, JavaScript, Azure, GCP",B.Tech,8.7,1,2,10,"GCP, Azure",Data Scientist,0
+"CSS, Kubernetes, Node.js, Python, React",MBA,3.4,1,3,9,"CSS, Kubernetes",ML Engineer,0
+"HTML, Data Analysis, Node.js, Excel, AWS",B.Tech,8.6,0,0,7,"Node.js, Excel",ML Engineer,0
+"React, Python, SQL, GCP, AWS, Node.js",B.Tech,0.4,0,3,2,"Python, Node.js",Data Scientist,0
+"React, Machine Learning, JavaScript, SQL, Kubernetes",PhD,7.5,4,1,9,"JavaScript, React",ML Engineer,0
+"GCP, Django, Data Analysis, CSS",PhD,5.3,0,3,3,"Django, Data Analysis",DevOps Engineer,1
+"C++, Data Analysis, AWS, HTML, Java, JavaScript",M.Tech,2.2,5,1,6,"C++, Java",ML Engineer,1
+"React, Python, Flask, Docker, SQL",B.Sc,8.5,2,1,5,"React, SQL",Web Developer,0
+"Docker, Azure, Java, JavaScript",M.Tech,3.4,0,3,4,"Java, JavaScript",ML Engineer,1
+"Excel, HTML, Docker, Deep Learning, JavaScript",B.Tech,0.1,3,0,4,"JavaScript, Excel",ML Engineer,1
+"Azure, Deep Learning, Java, Node.js, GCP, Kubernetes",MBA,2.6,1,2,10,"Azure, Node.js",Data Scientist,0
+"Flask, AWS, Docker",B.Sc,8.8,0,3,4,"Docker, Flask",Data Scientist,0
+"HTML, Machine Learning, Data Analysis",MBA,1.0,4,0,3,"Machine Learning, HTML",Web Developer,0
+"Flask, AWS, React",B.Sc,0.4,1,2,7,"AWS, React",Backend Engineer,1
+"HTML, GCP, Node.js, Flask, Data Analysis",B.Sc,4.4,5,0,2,"HTML, GCP",Backend Engineer,0
+"Azure, Kubernetes, Docker, Data Analysis, Django",M.Sc,6.2,0,0,1,"Data Analysis, Docker",Backend Engineer,0
+"Node.js, Django, C++, Kubernetes",PhD,2.7,3,1,9,"Django, C++",ML Engineer,0
+"HTML, Flask, Data Analysis",MBA,5.1,4,3,10,"HTML, Flask",ML Engineer,1
+"Machine Learning, Kubernetes, C++, Data Analysis, GCP, Node.js",M.Sc,7.1,4,3,8,"C++, GCP",Data Scientist,1
+"JavaScript, Docker, AWS, Java, Machine Learning",B.Tech,5.1,5,1,9,"Machine Learning, Docker",Backend Engineer,0
+"Docker, C++, Kubernetes",B.Sc,4.6,4,2,10,"Kubernetes, C++",ML Engineer,0
+"Flask, Excel, Machine Learning, Docker",B.Tech,5.8,2,1,4,"Flask, Excel",Backend Engineer,0
+"Flask, Python, Excel, JavaScript, HTML",M.Tech,1.5,1,0,9,"HTML, Python",Web Developer,0
+"SQL, Docker, Django, HTML, Node.js",M.Sc,4.6,0,2,2,"Docker, HTML",Data Scientist,0
+"Docker, AWS, Django, Deep Learning",B.Tech,8.7,4,0,7,"Django, AWS",Backend Engineer,0
+"Excel, Python, SQL",B.Sc,8.0,2,3,7,"Python, SQL",Web Developer,1
+"C++, Kubernetes, React, Flask, Django",M.Sc,4.5,5,3,1,"Kubernetes, Flask",Web Developer,1
+"JavaScript, Python, CSS, Machine Learning, GCP, HTML",M.Tech,3.3,4,1,8,"JavaScript, GCP",DevOps Engineer,0
+"Data Analysis, AWS, HTML",B.Sc,1.1,0,3,1,"Data Analysis, AWS",Backend Engineer,0
+"AWS, Deep Learning, JavaScript, Node.js, Django",B.Tech,4.8,0,3,7,"Node.js, AWS",Data Scientist,0
+"Java, AWS, SQL, GCP, Deep Learning, Kubernetes",MBA,0.5,2,2,6,"GCP, Kubernetes",Web Developer,0
+"C++, Deep Learning, HTML, Python, SQL",B.Sc,6.9,2,1,1,"HTML, C++",DevOps Engineer,1
+"C++, JavaScript, Deep Learning, Node.js, SQL",MBA,2.9,4,1,8,"Node.js, C++",Backend Engineer,0
+"Data Analysis, Flask, C++, SQL, Kubernetes",B.Sc,9.7,5,1,2,"Data Analysis, SQL",Web Developer,0
+"Deep Learning, CSS, C++, JavaScript, Node.js, React",M.Sc,2.9,5,1,6,"JavaScript, C++",Web Developer,0
+"JavaScript, Node.js, Python, Docker",B.Tech,9.0,3,2,2,"Python, JavaScript",Web Developer,0
+"JavaScript, C++, SQL, Docker, Machine Learning",B.Tech,2.8,1,3,6,"Machine Learning, JavaScript",Data Scientist,0
+"GCP, AWS, Node.js, C++, Deep Learning, SQL",M.Tech,4.1,1,0,8,"SQL, GCP",Web Developer,0
+"Data Analysis, React, SQL, AWS",MBA,1.0,2,3,5,"AWS, React",Data Scientist,0
+"Java, Excel, C++, Docker",B.Sc,7.1,5,0,9,"Docker, Excel",Backend Engineer,0
+"Node.js, React, Excel, GCP",M.Tech,3.4,3,1,3,"React, Node.js",Data Scientist,0
+"Flask, Node.js, GCP",B.Tech,1.2,5,1,8,"Flask, GCP",Data Scientist,1
+"GCP, Deep Learning, Docker, Azure, Flask, Kubernetes",M.Tech,4.6,3,3,7,"GCP, Kubernetes",DevOps Engineer,1
+"JavaScript, React, Machine Learning, Node.js, Django, SQL",B.Sc,3.3,5,0,9,"React, JavaScript",DevOps Engineer,0
+"Data Analysis, Java, Machine Learning",B.Tech,0.7,0,2,3,"Data Analysis, Java",Data Scientist,0
+"React, Flask, Excel, Django, Node.js, Deep Learning",PhD,2.7,5,3,10,"Deep Learning, Flask",ML Engineer,0
+"Django, SQL, Azure, React, Machine Learning",M.Tech,7.3,1,0,10,"Django, SQL",DevOps Engineer,1
+"Azure, GCP, Data Analysis, HTML, JavaScript",B.Tech,0.6,4,0,5,"JavaScript, HTML",Data Scientist,0
+"React, GCP, Django, SQL, C++, Kubernetes",PhD,4.9,1,0,1,"C++, SQL",DevOps Engineer,0
+"Flask, Machine Learning, GCP, Node.js, JavaScript",M.Sc,5.8,5,2,7,"GCP, JavaScript",ML Engineer,0
+"Node.js, Flask, Data Analysis, JavaScript",M.Tech,8.5,0,1,2,"Flask, Data Analysis",DevOps Engineer,0
+"Machine Learning, AWS, Docker, C++, Deep Learning, Data Analysis",B.Tech,9.3,2,1,9,"Deep Learning, AWS",DevOps Engineer,1
+"Deep Learning, Python, Django, C++",PhD,9.2,4,2,3,"Django, C++",Web Developer,0
+"Machine Learning, Java, GCP, SQL, JavaScript",B.Tech,4.8,3,1,7,"SQL, GCP",DevOps Engineer,0
+"React, Django, Machine Learning",B.Tech,6.3,3,0,5,"Machine Learning, React",Web Developer,0
+"GCP, Flask, Azure",MBA,0.9,0,1,1,"Flask, Azure",Web Developer,0
+"Node.js, Data Analysis, HTML",PhD,6.8,4,1,2,"Data Analysis, Node.js",Web Developer,1
+"Kubernetes, Excel, CSS",B.Tech,6.7,2,0,9,"Excel, Kubernetes",DevOps Engineer,0
+"GCP, AWS, Kubernetes, C++",B.Tech,0.5,3,1,8,"AWS, Kubernetes",Backend Engineer,1
+"React, C++, AWS",B.Tech,9.8,1,2,9,"AWS, C++",Data Scientist,1
+"CSS, Excel, Deep Learning, SQL, React",B.Sc,2.0,3,0,4,"Deep Learning, React",Web Developer,0
+"HTML, Django, Excel, Deep Learning, CSS, React",M.Tech,4.3,3,3,6,"Excel, Deep Learning",Web Developer,1
+"Excel, CSS, Node.js, JavaScript, Django, React",MBA,7.1,4,2,10,"React, JavaScript",DevOps Engineer,0
+"Django, Data Analysis, Kubernetes, React",B.Tech,9.5,3,1,10,"Data Analysis, Django",Data Scientist,0
+"C++, Machine Learning, Azure, Python",M.Sc,9.6,1,0,6,"Azure, C++",Web Developer,0
+"Docker, CSS, HTML, Excel, C++",M.Sc,1.6,1,3,9,"HTML, C++",Backend Engineer,0
+"Django, Python, HTML, JavaScript, GCP, CSS",M.Tech,1.9,3,2,10,"HTML, CSS",Data Scientist,1
+"React, HTML, Python, GCP, Excel, Docker",M.Sc,2.7,3,3,9,"React, HTML",DevOps Engineer,0
+"React, Excel, Azure, Flask, Java, Machine Learning",B.Sc,7.9,1,2,3,"Java, Flask",Data Scientist,1
+"Node.js, Machine Learning, GCP, Java, Docker",B.Sc,8.1,2,3,3,"Docker, GCP",Backend Engineer,0
+"Deep Learning, JavaScript, Node.js, Python, Java",B.Tech,10.0,4,1,10,"Python, Deep Learning",DevOps Engineer,1
+"CSS, Django, Flask",M.Tech,6.3,5,1,8,"Django, Flask",Web Developer,0
+"Docker, Azure, Django",M.Sc,0.4,4,2,3,"Docker, Django",ML Engineer,1
+"Flask, Python, Kubernetes, HTML, SQL",PhD,0.3,2,1,3,"Python, HTML",Backend Engineer,1
+"AWS, Node.js, Docker, Python, C++, Java",M.Tech,9.3,4,0,6,"C++, Docker",Web Developer,0
+"Azure, CSS, Node.js, Docker",M.Tech,9.5,4,3,9,"CSS, Docker",DevOps Engineer,1
+"Python, Machine Learning, CSS, Excel, SQL, Kubernetes",MBA,1.4,4,1,8,"Python, CSS",Backend Engineer,0
+"Machine Learning, Data Analysis, Flask",M.Sc,7.6,2,2,4,"Machine Learning, Data Analysis",Web Developer,1
+"JavaScript, Node.js, Machine Learning",M.Sc,4.9,0,3,9,"Node.js, Machine Learning",DevOps Engineer,0
+"AWS, Machine Learning, Flask, Django",MBA,4.7,1,0,6,"Django, AWS",Web Developer,0
+"SQL, Data Analysis, Python, Java, C++",M.Sc,1.6,5,1,1,"Java, Python",Web Developer,0
+"Java, Azure, JavaScript, Data Analysis, AWS",PhD,3.5,4,3,8,"JavaScript, Azure",ML Engineer,0
+"Django, GCP, Azure, CSS",B.Sc,9.8,4,2,2,"Django, CSS",Web Developer,1
+"Data Analysis, GCP, Python, Deep Learning, CSS, Excel",B.Tech,0.1,2,2,9,"Python, GCP",ML Engineer,0
+"Node.js, Kubernetes, Deep Learning, Flask, Java, Python",MBA,9.8,1,0,9,"Deep Learning, Python",ML Engineer,0
+"Kubernetes, Excel, Node.js, Java, JavaScript, GCP",B.Tech,5.6,2,3,1,"Node.js, JavaScript",DevOps Engineer,0
+"Flask, Django, JavaScript",M.Sc,4.6,4,2,9,"Django, JavaScript",Backend Engineer,1
+"Deep Learning, Excel, React, Data Analysis",M.Sc,6.6,5,3,8,"Data Analysis, Excel",Backend Engineer,1
+"SQL, Node.js, Machine Learning, JavaScript",PhD,2.1,0,3,3,"Node.js, SQL",ML Engineer,0
+"Machine Learning, JavaScript, Docker, Java",M.Tech,4.3,3,1,1,"Docker, Machine Learning",Web Developer,1
+"Machine Learning, Data Analysis, AWS, React, Flask, Kubernetes",B.Sc,1.6,4,2,1,"Data Analysis, React",Data Scientist,0
+"Node.js, React, C++, CSS, AWS",B.Tech,3.3,3,3,10,"Node.js, AWS",Web Developer,0
+"Kubernetes, JavaScript, Data Analysis, C++, GCP, Node.js",M.Tech,1.6,5,0,1,"GCP, C++",Backend Engineer,1
+"Excel, Java, Deep Learning, Azure",B.Tech,6.0,0,0,4,"Azure, Deep Learning",Data Scientist,1
+"Machine Learning, HTML, GCP, JavaScript",MBA,0.2,2,1,4,"JavaScript, GCP",Data Scientist,0
+"Java, HTML, Machine Learning, AWS, SQL, C++",B.Tech,4.1,0,3,8,"C++, Machine Learning",DevOps Engineer,1
+"Django, Python, Node.js, JavaScript, SQL",B.Tech,3.1,4,0,4,"SQL, JavaScript",Backend Engineer,0
+"AWS, Django, Azure, Kubernetes, React, Node.js",MBA,6.4,5,3,4,"Azure, React",Data Scientist,0
+"AWS, Deep Learning, Python, JavaScript, Django",M.Sc,8.8,0,2,4,"JavaScript, AWS",ML Engineer,0
+"JavaScript, Azure, Machine Learning, AWS, Node.js, Kubernetes",M.Tech,9.7,5,3,1,"Machine Learning, Node.js",DevOps Engineer,0
+"Deep Learning, Azure, CSS, AWS, Java",M.Tech,2.3,0,3,6,"Java, AWS",Data Scientist,0
+"Kubernetes, Django, Machine Learning, JavaScript, Docker",PhD,9.6,5,2,6,"Machine Learning, Kubernetes",Web Developer,0
+"Python, Django, Data Analysis, Docker, CSS, Deep Learning",M.Sc,1.2,4,0,6,"Python, CSS",Web Developer,1
+"Python, Machine Learning, C++, Java, SQL, Docker",PhD,7.6,5,2,10,"Docker, Machine Learning",ML Engineer,0
+"AWS, Machine Learning, GCP, Java, HTML, Flask",B.Sc,7.0,5,2,5,"HTML, GCP",Data Scientist,1
+"Django, Kubernetes, SQL",B.Tech,5.9,1,1,9,"SQL, Kubernetes",DevOps Engineer,0
+"Azure, JavaScript, Flask",PhD,3.1,3,3,7,"Azure, Flask",Data Scientist,1
+"Excel, C++, AWS, React",MBA,0.2,0,3,4,"Excel, C++",Web Developer,0
+"Python, SQL, Docker",M.Tech,0.8,0,0,3,"Python, Docker",ML Engineer,1
+"SQL, Java, Deep Learning, GCP, Azure",B.Tech,8.2,0,2,6,"Deep Learning, SQL",Data Scientist,0
+"Data Analysis, JavaScript, Django, Deep Learning",B.Sc,8.2,4,1,5,"Django, Deep Learning",DevOps Engineer,0
+"HTML, JavaScript, AWS",M.Tech,1.4,5,2,6,"AWS, JavaScript",Backend Engineer,1
+"Flask, Machine Learning, Docker, C++, Excel",M.Tech,0.9,5,1,5,"C++, Excel",Data Scientist,1
+"Java, Machine Learning, Node.js, React, Data Analysis, C++",M.Tech,5.9,4,2,9,"Node.js, Machine Learning",DevOps Engineer,0
+"Python, Machine Learning, React, CSS, Docker",B.Sc,6.5,4,0,10,"React, Python",Web Developer,0
+"CSS, Flask, Deep Learning, React, JavaScript, Kubernetes",MBA,0.4,4,1,2,"JavaScript, CSS",DevOps Engineer,0
+"Machine Learning, SQL, AWS, Flask, Django",PhD,7.3,5,0,5,"Django, SQL",Backend Engineer,1
+"Azure, Machine Learning, React, Docker",PhD,1.7,4,0,9,"Machine Learning, React",Data Scientist,0
+"Node.js, AWS, SQL, Azure, Excel, Docker",MBA,0.7,1,1,6,"Docker, SQL",ML Engineer,1
+"GCP, Node.js, Deep Learning",M.Tech,5.0,4,2,6,"Deep Learning, GCP",Data Scientist,0
+"Excel, Kubernetes, AWS, Node.js, Django",B.Tech,3.3,4,0,10,"Node.js, Excel",DevOps Engineer,1
+"Deep Learning, HTML, Java",B.Tech,8.7,5,3,2,"Java, HTML",Web Developer,0
+"Excel, Java, Docker, Deep Learning, Node.js",B.Sc,1.3,2,2,6,"Excel, Java",DevOps Engineer,1
+"Deep Learning, Data Analysis, AWS, JavaScript",M.Tech,9.2,1,1,9,"JavaScript, Deep Learning",Backend Engineer,1
+"Machine Learning, CSS, Flask, Excel",MBA,3.7,0,3,7,"Flask, Excel",Data Scientist,1
+"Kubernetes, GCP, SQL, Azure",M.Tech,1.3,0,1,3,"GCP, Kubernetes",Web Developer,1
+"React, Deep Learning, Data Analysis, Python",B.Tech,9.8,5,3,8,"Data Analysis, Deep Learning",DevOps Engineer,0
+"Python, GCP, CSS, Azure",MBA,8.7,3,1,1,"Python, Azure",Data Scientist,0
+"GCP, SQL, JavaScript, Python",PhD,5.4,4,2,10,"JavaScript, SQL",Data Scientist,0
+"Deep Learning, GCP, Flask, SQL, Java, Node.js",B.Sc,3.5,2,0,1,"GCP, Java",Backend Engineer,0
+"SQL, JavaScript, Kubernetes, Docker, CSS",PhD,1.7,2,3,4,"SQL, Kubernetes",ML Engineer,1
+"React, Java, C++, SQL, HTML, Machine Learning",M.Tech,4.6,0,2,4,"HTML, Java",Web Developer,0
+"Django, JavaScript, Excel, Data Analysis, Java",B.Sc,7.3,3,3,3,"JavaScript, Java",ML Engineer,0
+"SQL, Docker, Data Analysis, Excel, HTML",B.Tech,4.5,5,0,10,"Docker, Excel",DevOps Engineer,0
+"GCP, Azure, Data Analysis, C++, Deep Learning, CSS",MBA,1.0,0,3,10,"C++, Data Analysis",Backend Engineer,0
+"Kubernetes, C++, Excel, Django, Node.js",B.Sc,2.6,0,0,2,"Django, Kubernetes",Backend Engineer,1
+"HTML, Docker, GCP, Azure",B.Sc,6.7,0,2,1,"Docker, HTML",Backend Engineer,0
+"SQL, Kubernetes, Deep Learning, React, Machine Learning, CSS",M.Tech,10.0,3,3,6,"Deep Learning, CSS",Web Developer,0
+"Flask, JavaScript, Deep Learning, AWS, Machine Learning",MBA,8.6,4,1,2,"Deep Learning, JavaScript",Web Developer,0
+"Flask, Kubernetes, Docker, Machine Learning",B.Tech,9.2,2,2,1,"Kubernetes, Docker",DevOps Engineer,0
+"Machine Learning, C++, Kubernetes, AWS, HTML, Docker",MBA,3.7,5,1,7,"Docker, AWS",Data Scientist,0
+"Machine Learning, Java, CSS, React, HTML, JavaScript",M.Sc,3.6,1,3,4,"HTML, Machine Learning",ML Engineer,0
+"Azure, Django, C++, Flask, Excel, Python",B.Sc,7.6,2,1,2,"Django, Excel",Web Developer,1
+"Deep Learning, Data Analysis, JavaScript, React",B.Sc,8.5,0,1,6,"JavaScript, Data Analysis",Backend Engineer,0
+"Flask, JavaScript, Excel",M.Tech,6.7,4,2,5,"JavaScript, Flask",DevOps Engineer,0
+"C++, Excel, JavaScript",M.Tech,4.6,1,0,10,"JavaScript, Excel",Web Developer,0
+"Deep Learning, JavaScript, HTML, AWS, SQL",B.Sc,8.6,3,2,3,"SQL, Deep Learning",Web Developer,1
+"Django, Java, Azure, Excel, AWS",PhD,7.0,3,3,9,"Java, Azure",Data Scientist,0
+"JavaScript, Data Analysis, Deep Learning, HTML, SQL, Django",PhD,7.7,0,3,1,"Deep Learning, Data Analysis",ML Engineer,0
+"Machine Learning, Java, CSS",M.Sc,5.6,1,3,4,"CSS, Machine Learning",Backend Engineer,0
+"Python, Data Analysis, React, CSS, SQL, Machine Learning",B.Sc,5.9,4,0,2,"Data Analysis, CSS",Data Scientist,0
+"Kubernetes, JavaScript, Data Analysis, Excel, Docker, Deep Learning",MBA,4.8,3,1,9,"Deep Learning, Excel",DevOps Engineer,1
+"Python, JavaScript, Machine Learning, Kubernetes, HTML, SQL",M.Tech,9.6,2,0,1,"Machine Learning, Python",Backend Engineer,1
+"HTML, React, SQL, AWS, Machine Learning, Azure",M.Tech,8.5,4,2,3,"SQL, AWS",ML Engineer,0
+"Data Analysis, Azure, GCP",M.Tech,8.2,5,1,10,"Data Analysis, Azure",Web Developer,0
+"Docker, Flask, Data Analysis",MBA,6.5,5,0,10,"Docker, Flask",ML Engineer,1
+"HTML, SQL, CSS, AWS, Excel",M.Sc,2.3,2,2,10,"SQL, CSS",DevOps Engineer,1
+"Data Analysis, Node.js, HTML, Django, SQL",B.Tech,7.6,4,0,8,"Data Analysis, Django",Data Scientist,0
+"CSS, SQL, Deep Learning, React, Django, Kubernetes",B.Tech,0.1,2,2,10,"SQL, Deep Learning",Backend Engineer,0
+"Docker, Machine Learning, Deep Learning, Django, Node.js, GCP",MBA,0.7,4,2,10,"Node.js, Machine Learning",DevOps Engineer,1
+"Deep Learning, Azure, Docker, CSS, Data Analysis",B.Tech,8.7,4,2,7,"Azure, Deep Learning",DevOps Engineer,0
+"Excel, Docker, AWS, JavaScript",PhD,0.1,5,0,9,"Docker, AWS",Backend Engineer,0
+"C++, JavaScript, Azure, Deep Learning, Python",M.Sc,4.8,2,1,8,"Deep Learning, Azure",Backend Engineer,0
+"Docker, HTML, SQL, Machine Learning, Excel",B.Tech,6.1,5,0,1,"Machine Learning, Excel",Web Developer,1
+"HTML, CSS, Flask",M.Sc,8.9,2,1,3,"Flask, HTML",Backend Engineer,0
+"Machine Learning, GCP, HTML",MBA,8.8,2,3,1,"Machine Learning, HTML",ML Engineer,0
+"Deep Learning, Data Analysis, C++, HTML, Django, Machine Learning",MBA,2.2,5,3,4,"Data Analysis, HTML",Web Developer,0
+"Excel, JavaScript, Machine Learning, Python",PhD,8.4,1,1,3,"Machine Learning, Excel",Backend Engineer,0
+"Azure, React, JavaScript, Docker, GCP",MBA,6.9,1,2,7,"Azure, GCP",Data Scientist,1
+"Kubernetes, Docker, Azure",MBA,8.9,2,0,6,"Azure, Kubernetes",ML Engineer,0
+"Flask, Deep Learning, Django, Python, JavaScript",B.Tech,3.0,2,1,4,"Python, Deep Learning",ML Engineer,0
+"Excel, Machine Learning, Docker",M.Tech,9.1,3,2,9,"Excel, Docker",DevOps Engineer,1
+"CSS, Kubernetes, Data Analysis, Docker",M.Tech,0.7,0,0,8,"CSS, Data Analysis",DevOps Engineer,0
+"Java, React, AWS, HTML",PhD,4.2,3,3,4,"Java, HTML",Web Developer,0
+"Java, Python, HTML, Django, Excel",M.Sc,6.5,4,1,3,"Java, Django",ML Engineer,0
+"CSS, Azure, Django, Docker",PhD,2.9,5,3,9,"CSS, Docker",DevOps Engineer,0
+"Excel, React, AWS, Flask, Django",B.Tech,9.1,4,1,5,"Excel, Flask",ML Engineer,1
+"Excel, Deep Learning, Node.js",PhD,7.8,5,1,9,"Deep Learning, Node.js",Web Developer,0
+"Kubernetes, Azure, GCP",PhD,8.8,4,0,8,"Kubernetes, Azure",Data Scientist,0
+"Excel, Django, Java, HTML, Deep Learning",B.Sc,5.4,5,3,7,"Deep Learning, Django",DevOps Engineer,0
+"GCP, CSS, Flask, Java, JavaScript, C++",B.Tech,0.2,5,0,5,"CSS, Java",DevOps Engineer,0
+"Azure, Flask, Node.js, SQL, HTML, JavaScript",B.Tech,7.0,2,1,4,"HTML, Flask",Web Developer,1
+"Machine Learning, SQL, Data Analysis",M.Sc,2.2,0,1,3,"Machine Learning, Data Analysis",DevOps Engineer,1
+"Flask, SQL, Node.js",M.Sc,7.0,3,1,2,"Node.js, Flask",Web Developer,1
+"Excel, GCP, Kubernetes, React, JavaScript",M.Sc,3.8,1,0,7,"React, JavaScript",Data Scientist,1
+"AWS, C++, Azure, Docker, JavaScript",B.Sc,0.1,0,0,6,"Azure, AWS",Backend Engineer,1
+"Java, Docker, AWS, CSS, Data Analysis, Machine Learning",M.Tech,7.0,4,2,9,"AWS, Machine Learning",Backend Engineer,0
+"GCP, AWS, Excel, Flask, Docker, C++",B.Tech,0.4,4,3,1,"Flask, Docker",Backend Engineer,0
+"Excel, HTML, Docker, Java",B.Sc,7.3,0,2,2,"Excel, Java",Data Scientist,0
+"Azure, Excel, Deep Learning",M.Tech,8.0,0,1,5,"Azure, Deep Learning",Backend Engineer,1
+"Excel, Azure, Java, Django, SQL, GCP",B.Sc,2.0,1,0,4,"Java, SQL",Data Scientist,1
+"Flask, Azure, Excel",B.Sc,4.1,1,3,4,"Azure, Flask",Backend Engineer,0
+"Node.js, Deep Learning, Kubernetes",B.Sc,3.5,4,3,4,"Node.js, Kubernetes",ML Engineer,0
+"Flask, Java, Deep Learning",B.Tech,1.8,3,2,7,"Flask, Deep Learning",DevOps Engineer,0
+"SQL, Machine Learning, GCP",MBA,0.6,0,3,2,"GCP, Machine Learning",DevOps Engineer,0
+"Machine Learning, Deep Learning, Flask, Django",M.Sc,3.5,0,0,8,"Flask, Deep Learning",ML Engineer,0
+"Deep Learning, HTML, GCP",PhD,7.8,1,0,1,"HTML, Deep Learning",Data Scientist,1
+"Azure, Django, C++",B.Sc,6.6,2,1,3,"Azure, C++",Data Scientist,0
+"JavaScript, Excel, Java, Django, GCP",M.Sc,0.7,4,0,8,"Django, GCP",Web Developer,0
+"CSS, Node.js, Excel, Django, JavaScript, Azure",B.Tech,5.4,2,1,8,"JavaScript, Node.js",Data Scientist,0
+"Django, Docker, Java, Node.js, Kubernetes, SQL",M.Sc,9.8,1,1,1,"Docker, SQL",Backend Engineer,0
+"Java, Deep Learning, Django, Flask, Docker",M.Sc,3.8,1,2,2,"Docker, Flask",Backend Engineer,0
+"Machine Learning, SQL, CSS, Python, Kubernetes, React",M.Sc,7.9,5,2,5,"React, Machine Learning",Backend Engineer,0
+"Excel, Python, Flask",M.Sc,5.6,5,0,3,"Excel, Flask",Web Developer,0
+"Flask, C++, Django, React",M.Sc,0.5,4,1,10,"Django, React",ML Engineer,0
+"CSS, Deep Learning, C++, JavaScript, Java, SQL",B.Tech,7.2,0,1,5,"Deep Learning, Java",ML Engineer,0
+"Excel, Machine Learning, GCP, React, JavaScript",PhD,7.3,0,0,6,"GCP, JavaScript",Data Scientist,0
+"SQL, Machine Learning, GCP, AWS",M.Tech,4.2,3,0,6,"GCP, SQL",Data Scientist,0
+"C++, JavaScript, Flask, Java",PhD,4.1,5,2,1,"Flask, Java",DevOps Engineer,0
+"AWS, Kubernetes, Node.js, HTML, React, Azure",PhD,0.4,5,0,6,"AWS, Node.js",Backend Engineer,0
+"Java, HTML, Django, Python, C++, React",M.Tech,4.2,0,2,1,"HTML, Java",DevOps Engineer,0
+"CSS, AWS, Azure, Django",MBA,6.1,0,1,1,"Azure, Django",Data Scientist,0
+"Java, Excel, AWS, JavaScript, HTML",M.Tech,8.4,5,0,1,"JavaScript, AWS",Data Scientist,0
+"Excel, Deep Learning, SQL",PhD,9.2,4,3,5,"Excel, SQL",Web Developer,0
+"C++, Deep Learning, Django",PhD,5.8,2,1,5,"Django, C++",DevOps Engineer,0
+"Flask, Python, GCP, Node.js",M.Tech,1.7,1,2,1,"Flask, Node.js",DevOps Engineer,0
+"C++, CSS, Deep Learning, React",B.Sc,4.8,0,1,7,"CSS, React",Backend Engineer,0
+"JavaScript, GCP, Docker, Kubernetes, React",B.Tech,4.4,0,1,2,"React, JavaScript",Data Scientist,0
+"Flask, Data Analysis, Docker, AWS, Excel",B.Tech,3.8,4,2,8,"Excel, Flask",ML Engineer,0
+"Java, Node.js, SQL, HTML, Kubernetes, Python",B.Sc,8.3,2,3,5,"Kubernetes, Node.js",Web Developer,0
+"Data Analysis, GCP, CSS, SQL",B.Tech,5.4,1,1,6,"CSS, SQL",Backend Engineer,0
+"GCP, Machine Learning, CSS, SQL, Django",PhD,3.1,5,3,6,"CSS, Django",DevOps Engineer,0
+"HTML, CSS, Excel, Data Analysis",B.Tech,5.9,3,1,3,"Excel, HTML",Backend Engineer,0
+"Data Analysis, Docker, Machine Learning, JavaScript, React, SQL",PhD,9.8,1,1,5,"Data Analysis, SQL",Web Developer,0
+"HTML, Excel, Deep Learning, Python, Node.js",M.Sc,0.9,0,1,7,"Node.js, Python",Web Developer,0
+"GCP, Machine Learning, Docker, Deep Learning",M.Sc,7.4,2,0,4,"GCP, Machine Learning",Data Scientist,0
+"Kubernetes, React, Docker, C++, Django",M.Tech,5.5,3,0,5,"Django, C++",Data Scientist,0
+"GCP, Node.js, AWS, JavaScript, Python",B.Sc,8.4,5,0,9,"AWS, GCP",Backend Engineer,1
+"Python, JavaScript, Azure, Docker, Flask",M.Tech,8.5,3,1,1,"Azure, Python",ML Engineer,0
+"Flask, GCP, JavaScript, C++, Machine Learning, Java",M.Sc,8.6,1,2,6,"C++, Machine Learning",Web Developer,0
+"AWS, C++, React",M.Tech,2.1,5,1,7,"C++, AWS",Backend Engineer,0
+"Excel, C++, Docker",PhD,4.9,2,3,4,"Docker, C++",Web Developer,0
+"HTML, React, Django",PhD,2.3,5,1,9,"Django, React",Data Scientist,0
+"Django, Azure, Data Analysis, AWS, CSS",B.Tech,5.5,0,2,10,"AWS, Data Analysis",Backend Engineer,0
+"Docker, AWS, SQL, C++",B.Sc,0.5,5,3,1,"AWS, SQL",ML Engineer,0
+"Docker, Python, Deep Learning",B.Tech,9.8,4,1,7,"Docker, Python",Backend Engineer,0
+"SQL, Machine Learning, AWS, React",PhD,5.6,4,0,7,"React, AWS",DevOps Engineer,1
+"Machine Learning, Python, Excel, Django, AWS",B.Sc,8.5,4,3,2,"Django, Excel",DevOps Engineer,0
+"JavaScript, Data Analysis, Java, Kubernetes",M.Sc,9.1,4,0,4,"Data Analysis, Java",Backend Engineer,0
+"Python, Node.js, Excel, C++",B.Sc,0.3,0,0,9,"Python, C++",Backend Engineer,0
+"Flask, Kubernetes, GCP, Machine Learning, HTML",PhD,2.5,3,3,4,"HTML, GCP",Backend Engineer,0
+"Deep Learning, HTML, Node.js, JavaScript, Excel",B.Tech,3.8,3,0,8,"Node.js, HTML",Backend Engineer,0
+"AWS, Django, Docker, React, JavaScript, CSS",B.Tech,1.7,5,2,1,"AWS, React",Web Developer,0
+"Java, React, C++, GCP, Django",M.Tech,3.8,0,0,6,"Java, GCP",ML Engineer,0
+"JavaScript, Azure, HTML, Django",B.Sc,1.6,5,1,7,"HTML, JavaScript",Web Developer,0
+"CSS, JavaScript, Docker",B.Tech,7.0,2,3,2,"JavaScript, CSS",DevOps Engineer,0
+"C++, Kubernetes, Deep Learning, Machine Learning, Docker, HTML",B.Tech,8.8,1,1,1,"Docker, Kubernetes",Data Scientist,1
+"Python, Azure, Deep Learning, Java",B.Tech,7.7,1,0,5,"Python, Java",ML Engineer,1
+"CSS, Node.js, Flask, GCP, Deep Learning, Kubernetes",MBA,3.1,1,2,1,"Kubernetes, CSS",DevOps Engineer,0
+"AWS, HTML, Python, Excel, Docker, Kubernetes",B.Sc,2.3,5,3,3,"Excel, Kubernetes",ML Engineer,1
+"React, Java, C++, JavaScript, Python, HTML",M.Tech,8.2,5,1,5,"Java, JavaScript",Backend Engineer,1
+"JavaScript, Deep Learning, Node.js",M.Tech,6.4,3,0,4,"Node.js, JavaScript",Backend Engineer,0
+"Java, Docker, React, Node.js, SQL, C++",M.Tech,0.4,5,3,7,"Java, React",Web Developer,0
+"Machine Learning, Excel, React",B.Tech,8.0,0,2,8,"React, Excel",Web Developer,0
+"Node.js, Flask, React",M.Tech,10.0,3,1,6,"Node.js, Flask",ML Engineer,1
+"Azure, Kubernetes, CSS, SQL, Data Analysis",M.Tech,6.2,5,1,1,"CSS, Azure",Data Scientist,1
+"C++, Deep Learning, Docker, Flask",B.Sc,1.6,4,2,5,"C++, Deep Learning",Backend Engineer,0
+"SQL, GCP, Node.js",M.Sc,9.4,3,3,10,"Node.js, GCP",Web Developer,0
+"Deep Learning, SQL, HTML, React, Excel, GCP",M.Sc,3.0,1,0,7,"React, Deep Learning",Data Scientist,0
+"Django, Java, Flask, Deep Learning, Machine Learning",PhD,5.9,1,1,3,"Deep Learning, Flask",Data Scientist,0
+"Node.js, AWS, Java, GCP",M.Sc,2.9,4,0,3,"Node.js, GCP",Web Developer,0
+"Azure, Flask, Kubernetes",B.Sc,2.3,3,2,1,"Flask, Kubernetes",DevOps Engineer,1
+"Flask, Node.js, GCP",M.Tech,7.7,1,0,7,"GCP, Flask",DevOps Engineer,0
+"Machine Learning, Java, React",M.Tech,4.5,4,2,5,"Java, Machine Learning",DevOps Engineer,0
+"Excel, HTML, C++, Node.js, CSS",PhD,2.6,2,0,10,"C++, Node.js",DevOps Engineer,0
+"Docker, AWS, Deep Learning, Django, Excel",B.Sc,4.2,0,0,8,"Docker, AWS",Data Scientist,0
+"Java, Flask, Docker, C++, Node.js",PhD,4.0,1,2,2,"Flask, Docker",Web Developer,1
+"C++, Django, Node.js",M.Tech,6.7,1,1,4,"Django, Node.js",Web Developer,0
+"Kubernetes, Data Analysis, Django",M.Tech,5.6,5,3,5,"Kubernetes, Data Analysis",Web Developer,0
+"Flask, JavaScript, Excel, Node.js",M.Sc,1.2,3,0,4,"JavaScript, Excel",Web Developer,1
+"Java, Django, SQL, Data Analysis, Flask, Python",B.Sc,1.8,3,2,6,"Data Analysis, Flask",DevOps Engineer,0
+"Excel, GCP, HTML, Flask, SQL",M.Tech,0.3,1,2,9,"GCP, Flask",DevOps Engineer,0
+"Java, Django, Deep Learning, SQL",MBA,3.0,1,3,9,"Django, Deep Learning",ML Engineer,1
+"Machine Learning, SQL, Java",MBA,8.6,2,1,8,"SQL, Java",DevOps Engineer,0
+"Machine Learning, Docker, Python",B.Tech,7.9,0,1,3,"Docker, Python",Backend Engineer,0
+"Flask, C++, SQL",B.Sc,5.4,5,1,5,"SQL, C++",Data Scientist,0
+"Excel, SQL, GCP, CSS",PhD,8.0,3,1,7,"Excel, SQL",Web Developer,0
+"React, GCP, Deep Learning",B.Sc,9.8,2,2,2,"Deep Learning, React",Backend Engineer,1
+"Data Analysis, HTML, Django, Docker, Node.js",M.Tech,6.9,2,3,9,"Data Analysis, Django",Web Developer,1
+"Java, GCP, Excel",M.Sc,9.8,2,0,5,"GCP, Excel",Backend Engineer,0
+"Python, Excel, CSS",M.Tech,1.8,3,3,1,"Python, Excel",Backend Engineer,0
+"Kubernetes, Azure, Deep Learning",B.Sc,5.7,1,2,10,"Deep Learning, Kubernetes",Backend Engineer,1
+"React, Excel, Django, Machine Learning",MBA,9.8,2,2,9,"React, Machine Learning",Backend Engineer,0
+"Excel, C++, Docker, Data Analysis, Node.js, CSS",M.Sc,1.2,5,3,2,"Docker, Node.js",ML Engineer,0
+"Node.js, SQL, C++, Flask, AWS, Excel",B.Tech,7.3,1,1,2,"Flask, Node.js",ML Engineer,0
+"Machine Learning, Node.js, Django, Deep Learning",B.Sc,5.7,0,1,2,"Machine Learning, Node.js",ML Engineer,0
+"Django, Excel, JavaScript, AWS, Azure, Deep Learning",M.Tech,4.6,0,3,4,"Django, Excel",Data Scientist,0
+"Docker, JavaScript, Java",B.Sc,0.9,0,1,4,"Java, Docker",DevOps Engineer,0
+"React, Excel, C++, Django",PhD,0.4,5,2,9,"Django, C++",Data Scientist,0
+"JavaScript, GCP, Kubernetes, Deep Learning, Azure, React",M.Sc,1.5,2,2,7,"JavaScript, GCP",DevOps Engineer,0
+"Machine Learning, Node.js, Data Analysis, Deep Learning, JavaScript",PhD,9.7,4,1,7,"Deep Learning, Data Analysis",DevOps Engineer,0
+"Flask, AWS, Data Analysis, Machine Learning, GCP",MBA,5.1,1,2,5,"Data Analysis, AWS",Web Developer,0
+"AWS, GCP, HTML, JavaScript",B.Sc,7.2,3,2,9,"HTML, AWS",ML Engineer,0
+"SQL, Deep Learning, GCP, Flask",PhD,9.1,1,1,10,"SQL, Deep Learning",Web Developer,0
+"Node.js, Azure, Kubernetes, Machine Learning, Excel, HTML",MBA,2.1,2,3,3,"HTML, Node.js",Backend Engineer,1
+"CSS, JavaScript, Flask, Python, Kubernetes, C++",M.Tech,8.6,4,3,9,"Flask, CSS",ML Engineer,0
+"GCP, Flask, Java, Node.js",B.Sc,4.8,3,3,9,"Java, Node.js",Backend Engineer,0
+"Python, Azure, Kubernetes, React, JavaScript, Data Analysis",B.Tech,7.2,3,0,7,"Azure, React",DevOps Engineer,0
+"Deep Learning, Java, AWS",MBA,0.8,5,2,6,"AWS, Deep Learning",DevOps Engineer,0
+"Flask, Python, Deep Learning, Java",M.Tech,1.3,0,1,8,"Deep Learning, Flask",Data Scientist,0
+"GCP, Flask, AWS, Excel",M.Tech,5.7,5,0,10,"Excel, AWS",Backend Engineer,0
+"CSS, Flask, Docker, HTML, C++, Data Analysis",B.Sc,9.6,0,1,4,"Docker, Data Analysis",Data Scientist,0
+"Django, C++, Flask, HTML, Python, Machine Learning",B.Tech,1.9,5,0,3,"Machine Learning, C++",DevOps Engineer,1
+"SQL, Flask, Kubernetes, Node.js, Docker",MBA,5.4,5,1,10,"Node.js, Kubernetes",Data Scientist,1
+"Java, C++, Docker, Data Analysis",B.Tech,6.4,1,2,1,"Java, Data Analysis",ML Engineer,1
+"Django, Data Analysis, Flask, GCP",MBA,1.3,3,1,5,"Data Analysis, Django",DevOps Engineer,0
+"Django, GCP, React",MBA,9.9,4,0,10,"Django, GCP",Data Scientist,1
+"Kubernetes, React, C++, Deep Learning",PhD,6.4,2,0,10,"C++, Kubernetes",Data Scientist,0
+"Django, Docker, Node.js, Java",MBA,6.8,5,2,7,"Node.js, Django",DevOps Engineer,0
+"Kubernetes, AWS, Azure, HTML, Django, Data Analysis",M.Sc,2.4,5,3,4,"AWS, HTML",Data Scientist,0
+"Django, Data Analysis, C++",PhD,1.4,0,0,2,"C++, Data Analysis",DevOps Engineer,0
+"GCP, CSS, Python, Kubernetes, JavaScript",B.Tech,0.3,1,1,3,"JavaScript, Python",DevOps Engineer,1
+"SQL, Java, Node.js",M.Sc,3.8,0,3,7,"Java, SQL",Backend Engineer,0
+"Kubernetes, CSS, Data Analysis, Flask",M.Sc,4.1,3,2,9,"Data Analysis, Kubernetes",ML Engineer,0
+"Deep Learning, Node.js, Data Analysis, Python, SQL, GCP",MBA,1.7,3,3,5,"Python, GCP",ML Engineer,1
+"C++, Excel, React",B.Tech,0.8,2,0,4,"C++, React",Web Developer,0
+"AWS, CSS, Docker, Data Analysis, React, SQL",B.Tech,6.6,4,0,10,"AWS, CSS",Web Developer,0
+"Excel, Docker, HTML, GCP, Machine Learning",PhD,7.1,0,3,1,"HTML, Machine Learning",Data Scientist,1
+"Flask, JavaScript, GCP",MBA,3.0,0,2,10,"GCP, JavaScript",Web Developer,0
+"C++, Azure, Java, Flask, Python, Node.js",PhD,4.7,0,1,1,"C++, Flask",ML Engineer,0
+"Python, C++, Flask",PhD,2.1,2,2,4,"Flask, C++",ML Engineer,0
+"Data Analysis, HTML, React, C++, AWS",B.Tech,9.5,1,0,1,"AWS, React",ML Engineer,1
+"C++, Azure, Flask",B.Tech,6.4,2,1,9,"Azure, C++",Web Developer,1
+"GCP, Node.js, SQL, Kubernetes",M.Tech,2.3,4,1,1,"Kubernetes, GCP",Backend Engineer,0
+"Deep Learning, JavaScript, C++, AWS, Docker",M.Sc,5.8,5,0,2,"C++, Docker",ML Engineer,0
+"Excel, Docker, AWS",B.Tech,0.4,0,2,8,"AWS, Excel",Backend Engineer,0
+"Python, SQL, Docker",MBA,8.1,1,1,5,"SQL, Python",ML Engineer,0
+"Machine Learning, Django, HTML",M.Sc,4.2,3,2,2,"Machine Learning, HTML",Backend Engineer,0
+"CSS, HTML, AWS, Flask, Java, Django",B.Sc,9.6,0,0,6,"HTML, CSS",ML Engineer,0
+"Docker, Java, React, CSS, Kubernetes",M.Sc,1.9,3,3,8,"Java, React",ML Engineer,0
+"Node.js, Azure, JavaScript, Flask, Python, AWS",MBA,6.4,3,2,5,"Python, AWS",Web Developer,1
+"Azure, Python, HTML, AWS, Docker, Excel",M.Sc,8.3,1,3,7,"AWS, Python",Backend Engineer,0
+"SQL, Python, React, GCP",B.Sc,1.8,5,2,3,"React, GCP",ML Engineer,0
+"JavaScript, Data Analysis, Docker",B.Tech,1.2,4,2,1,"JavaScript, Data Analysis",Data Scientist,0
+"Azure, Kubernetes, JavaScript, Python, Deep Learning",B.Sc,1.1,5,0,5,"Python, Azure",DevOps Engineer,0
+"Flask, SQL, Azure, Python, Kubernetes",B.Tech,1.3,4,2,2,"Kubernetes, Python",Backend Engineer,0
+"Django, JavaScript, Java, Excel",MBA,6.0,5,2,8,"JavaScript, Django",ML Engineer,0
+"Django, C++, Java, AWS, Azure, Flask",M.Tech,3.1,4,1,1,"Flask, Java",ML Engineer,0
+"SQL, React, Data Analysis, CSS, Azure",MBA,2.1,5,3,10,"Data Analysis, CSS",Web Developer,0
+"Flask, React, Node.js, C++, Kubernetes, Django",MBA,8.6,3,2,1,"Node.js, React",Web Developer,1
+"CSS, GCP, Docker, AWS",MBA,2.2,1,2,9,"GCP, Docker",Web Developer,0
+"Java, Machine Learning, Kubernetes",M.Tech,6.2,4,1,10,"Machine Learning, Kubernetes",DevOps Engineer,1
+"JavaScript, SQL, C++",MBA,3.6,3,2,1,"C++, JavaScript",DevOps Engineer,0
+"Python, Java, GCP",B.Tech,9.0,2,0,10,"GCP, Python",ML Engineer,0
+"React, Azure, JavaScript, Machine Learning",MBA,7.3,0,1,3,"Azure, Machine Learning",Web Developer,1
+"Data Analysis, JavaScript, Docker",PhD,0.7,4,0,7,"JavaScript, Docker",Backend Engineer,0
+"CSS, Flask, Deep Learning, Data Analysis, GCP, Node.js",PhD,9.5,2,3,5,"Data Analysis, Flask",DevOps Engineer,0
+"Kubernetes, Excel, React, Flask, CSS",PhD,1.5,1,3,10,"CSS, Kubernetes",Data Scientist,0
+"Flask, HTML, Machine Learning, Node.js, React, JavaScript",M.Sc,1.4,1,0,6,"Node.js, HTML",DevOps Engineer,0
+"Flask, HTML, Machine Learning, Node.js",B.Sc,9.9,5,0,7,"HTML, Machine Learning",ML Engineer,1
+"Deep Learning, React, SQL, JavaScript, Node.js",PhD,8.6,2,0,4,"React, SQL",DevOps Engineer,1
+"HTML, GCP, React, SQL, JavaScript",B.Sc,2.4,4,0,8,"JavaScript, SQL",Web Developer,1
+"Kubernetes, AWS, C++, Python, Node.js, Data Analysis",PhD,3.4,4,0,2,"C++, Node.js",Data Scientist,0
+"Python, SQL, Django, Java",M.Tech,8.7,4,0,7,"SQL, Java",Backend Engineer,0
+"Kubernetes, C++, JavaScript, GCP, Data Analysis, SQL",M.Sc,5.6,2,1,9,"Kubernetes, Data Analysis",Data Scientist,0
+"Machine Learning, SQL, Node.js, Docker",B.Sc,8.0,0,2,2,"Machine Learning, SQL",Data Scientist,0
+"SQL, C++, Data Analysis, AWS, React, Excel",M.Sc,3.4,0,3,1,"C++, Data Analysis",Backend Engineer,0
+"Data Analysis, Java, Excel, Machine Learning, CSS",B.Sc,7.5,3,1,10,"Excel, Data Analysis",Data Scientist,1
+"Java, CSS, Kubernetes, JavaScript, Data Analysis",PhD,2.0,1,2,9,"Data Analysis, CSS",Backend Engineer,0
+"HTML, Deep Learning, Data Analysis, Kubernetes, Java",B.Tech,6.9,4,2,10,"Deep Learning, Java",Backend Engineer,0
+"Docker, CSS, Machine Learning, Kubernetes, Azure",PhD,7.1,2,2,6,"Machine Learning, CSS",Backend Engineer,1
+"Docker, React, Deep Learning, Kubernetes",M.Sc,8.2,2,2,5,"React, Deep Learning",Web Developer,1
+"Deep Learning, GCP, CSS, Django, HTML",B.Tech,1.3,3,3,3,"CSS, Deep Learning",ML Engineer,1
+"Kubernetes, HTML, Data Analysis, CSS, SQL",MBA,3.4,5,2,7,"Kubernetes, HTML",Data Scientist,0
+"AWS, Java, SQL",M.Sc,3.9,3,0,8,"SQL, AWS",Web Developer,0
+"CSS, Data Analysis, Deep Learning",MBA,6.3,5,2,4,"Deep Learning, CSS",DevOps Engineer,0
+"Python, JavaScript, Node.js, Kubernetes",PhD,1.3,2,1,1,"Kubernetes, JavaScript",Data Scientist,0
+"Flask, Docker, Node.js, Azure, React, AWS",MBA,9.1,5,1,1,"AWS, React",ML Engineer,1
+"HTML, JavaScript, Java, CSS, Node.js, SQL",B.Tech,6.1,4,1,6,"JavaScript, SQL",Data Scientist,1
+"Python, AWS, Deep Learning, Java",B.Sc,3.7,3,0,2,"AWS, Java",Web Developer,0
+"Node.js, React, Flask, GCP, HTML, Deep Learning",B.Sc,8.0,5,2,3,"GCP, HTML",Backend Engineer,0
+"CSS, HTML, Kubernetes, GCP, Machine Learning, React",PhD,8.7,5,3,1,"HTML, Machine Learning",Web Developer,0
+"C++, HTML, Node.js, Machine Learning, GCP",MBA,0.3,0,3,5,"HTML, GCP",Backend Engineer,0
+"Data Analysis, Deep Learning, Kubernetes",B.Tech,3.1,1,3,7,"Data Analysis, Kubernetes",ML Engineer,0
+"Flask, Azure, Docker, C++, AWS",M.Tech,7.0,5,0,1,"Docker, AWS",Backend Engineer,0
+"CSS, React, Docker",MBA,1.9,2,0,5,"CSS, React",Backend Engineer,0
+"Kubernetes, C++, Machine Learning, Excel",B.Tech,9.1,4,2,10,"Excel, Kubernetes",Web Developer,1
+"GCP, Django, C++",PhD,1.6,2,0,1,"GCP, C++",Backend Engineer,0
+"AWS, Kubernetes, Flask",B.Tech,7.1,1,1,2,"AWS, Flask",ML Engineer,1
+"GCP, SQL, Data Analysis, Django, React",M.Tech,5.0,5,2,8,"SQL, Django",Web Developer,0
+"Docker, CSS, Data Analysis",PhD,3.5,3,3,2,"Docker, Data Analysis",ML Engineer,0
+"CSS, Node.js, Excel, Django, Machine Learning",B.Tech,0.7,4,0,5,"CSS, Excel",Web Developer,0
+"C++, Machine Learning, Flask, SQL",MBA,7.0,1,2,7,"Flask, Machine Learning",Web Developer,0
+"Flask, Docker, Kubernetes, React, Azure, JavaScript",M.Tech,1.3,3,3,9,"JavaScript, Azure",Web Developer,1
+"Deep Learning, Azure, Docker, C++, Machine Learning, JavaScript",MBA,3.1,2,3,4,"Deep Learning, JavaScript",Backend Engineer,1
+"AWS, Java, SQL",MBA,1.0,3,3,10,"Java, AWS",Web Developer,0
+"Docker, JavaScript, Python, AWS",MBA,10.0,2,0,1,"AWS, JavaScript",DevOps Engineer,0
+"Java, Python, AWS",B.Sc,3.9,5,1,3,"Java, AWS",DevOps Engineer,0
+"Flask, SQL, Deep Learning, React, HTML, Python",B.Tech,2.1,3,1,5,"Flask, HTML",ML Engineer,1
+"Python, Flask, Kubernetes, AWS, GCP",PhD,1.5,0,0,10,"Flask, GCP",Data Scientist,1
+"Docker, Machine Learning, Deep Learning, Azure",MBA,4.5,1,3,6,"Docker, Machine Learning",Web Developer,0
+"Azure, JavaScript, C++, HTML",PhD,3.1,0,1,7,"C++, HTML",ML Engineer,0
+"SQL, Data Analysis, Machine Learning, HTML, Python",B.Sc,7.5,1,2,8,"Data Analysis, SQL",ML Engineer,1
+"JavaScript, Node.js, C++, Kubernetes, Azure",PhD,5.6,2,2,6,"JavaScript, C++",Data Scientist,0
+"React, Node.js, Deep Learning, Docker",MBA,9.7,5,2,9,"React, Node.js",DevOps Engineer,1
+"Java, Deep Learning, Data Analysis, JavaScript, React, Excel",M.Tech,1.8,2,2,1,"JavaScript, Java",Data Scientist,1
+"SQL, HTML, Java, AWS, React",B.Sc,7.5,0,2,6,"AWS, Java",Web Developer,0
+"GCP, AWS, Kubernetes, Deep Learning, Docker, Machine Learning",M.Sc,0.9,2,0,6,"Machine Learning, GCP",Web Developer,0
+"C++, Flask, Docker",M.Sc,0.8,4,0,5,"Docker, Flask",Backend Engineer,0
+"Kubernetes, Machine Learning, JavaScript, Java, AWS, Azure",B.Sc,9.5,4,1,5,"JavaScript, Kubernetes",Data Scientist,0
+"Java, JavaScript, Excel, React, SQL",M.Tech,6.1,0,1,10,"React, SQL",Web Developer,0
+"CSS, Node.js, Flask",M.Tech,9.3,0,0,10,"CSS, Flask",Backend Engineer,1
+"SQL, Java, CSS, Machine Learning, HTML, Azure",B.Sc,9.3,2,1,5,"SQL, HTML",Data Scientist,0
+"Flask, C++, Docker, React, GCP, Django",B.Tech,4.4,5,1,8,"C++, Flask",Web Developer,0
+"Python, Excel, JavaScript, Flask, Azure",MBA,8.4,3,3,8,"JavaScript, Azure",DevOps Engineer,0
+"Flask, Deep Learning, HTML, GCP",MBA,2.9,3,1,4,"HTML, Deep Learning",DevOps Engineer,0
+"GCP, C++, AWS, Docker, React, Machine Learning",B.Sc,5.1,3,1,6,"Machine Learning, AWS",Data Scientist,1
+"Kubernetes, Data Analysis, Deep Learning, Docker",MBA,2.0,1,3,7,"Kubernetes, Docker",ML Engineer,0
+"GCP, React, HTML, AWS",PhD,0.2,5,2,7,"AWS, GCP",Data Scientist,0
+"Java, React, Kubernetes, Django, Node.js, Docker",M.Tech,0.6,4,3,2,"Django, React",Backend Engineer,1
+"SQL, Node.js, Excel, Deep Learning, CSS, Azure",PhD,2.9,0,0,4,"CSS, SQL",Data Scientist,1
+"HTML, Deep Learning, Data Analysis, CSS",MBA,9.2,3,1,6,"Deep Learning, HTML",Data Scientist,1
+"GCP, Data Analysis, CSS, Deep Learning, C++",B.Sc,3.1,4,0,10,"Data Analysis, GCP",Data Scientist,0
+"Flask, React, Machine Learning, AWS",M.Tech,3.6,4,0,3,"AWS, React",Web Developer,0
+"Data Analysis, HTML, React, Excel, Machine Learning, Python",B.Tech,4.4,3,0,4,"React, Excel",Web Developer,0
+"HTML, CSS, Data Analysis, SQL, GCP, React",M.Sc,5.0,2,1,7,"CSS, Data Analysis",Backend Engineer,0
+"AWS, Django, JavaScript, React, Python, Node.js",PhD,5.5,2,0,8,"AWS, Python",DevOps Engineer,0
+"Data Analysis, Django, Deep Learning, HTML, Node.js",B.Tech,0.3,1,3,10,"Data Analysis, Deep Learning",Data Scientist,1
+"Node.js, Docker, Flask, Python, React, Data Analysis",MBA,6.4,1,3,9,"Data Analysis, Flask",Web Developer,1
+"Azure, AWS, CSS",M.Tech,1.0,0,3,5,"Azure, AWS",ML Engineer,0
+"SQL, CSS, Kubernetes, Azure",B.Sc,2.3,5,2,8,"Azure, Kubernetes",ML Engineer,1
+"HTML, Data Analysis, Django, Docker, CSS, SQL",MBA,8.0,2,3,9,"SQL, Docker",DevOps Engineer,0
+"HTML, C++, Java",M.Tech,2.7,5,3,7,"HTML, Java",DevOps Engineer,0
+"Machine Learning, AWS, Data Analysis, HTML",B.Sc,6.2,0,1,2,"Data Analysis, Machine Learning",Data Scientist,0
+"Machine Learning, Excel, GCP, Deep Learning, Kubernetes",MBA,8.1,0,0,8,"Machine Learning, GCP",ML Engineer,1
+"JavaScript, Django, Azure",B.Tech,2.6,4,0,8,"Django, Azure",Web Developer,0
+"JavaScript, Azure, SQL, Django, Deep Learning",MBA,8.0,1,2,8,"Deep Learning, JavaScript",DevOps Engineer,0
+"React, Python, Excel",B.Tech,1.4,3,2,7,"React, Excel",Web Developer,0
+"Docker, React, Java",M.Sc,7.5,5,0,9,"Docker, Java",ML Engineer,1
+"React, Node.js, SQL, Flask",B.Tech,5.4,5,1,6,"Flask, React",Web Developer,0
+"Machine Learning, GCP, Node.js",B.Tech,4.2,0,1,3,"Node.js, Machine Learning",Backend Engineer,0
+"CSS, Python, GCP, Excel, SQL, Django",MBA,9.5,0,2,4,"Excel, Python",Backend Engineer,1
+"Excel, React, Docker, Deep Learning, Java, Flask",M.Sc,4.8,5,1,6,"Java, React",DevOps Engineer,0
+"Node.js, AWS, Django, SQL, Kubernetes",M.Sc,6.8,3,0,6,"AWS, Node.js",Data Scientist,1
+"Deep Learning, CSS, Django, Docker, GCP, Azure",MBA,5.1,5,3,1,"Azure, Django",Web Developer,0
+"CSS, Excel, Data Analysis, Kubernetes, JavaScript, Python",M.Tech,9.6,2,0,4,"Data Analysis, Python",Backend Engineer,0
+"Kubernetes, Flask, Azure",B.Tech,9.4,4,0,5,"Azure, Flask",Backend Engineer,0

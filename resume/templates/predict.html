@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Prediction - Resume Checker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .font-josefin { font-family: 'Josefin Sans', sans-serif; }
+        .font-dm { font-family: 'DM Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-purple-100 to-green-50 font-dm min-h-screen">
+    <!-- Navigation Bar -->
+    <header class="flex justify-between items-center px-6 py-4 bg-purple-100/70 backdrop-blur-sm shadow-sm">
+        <div class="flex items-center space-x-1">
+            <img src="https://enhancv.com/favicon.ico" alt="Logo" class="w-5 h-5" />
+            <span class="text-black font-bold font-josefin">Enhancv</span>
+        </div>
+        <nav class="hidden md:flex space-x-6 text-sm text-black">
+            <a href="/" class="hover:text-green-400">Home</a>
+            <a href="/about" class="hover:text-green-400">About</a>
+            <a href="/contact" class="hover:text-green-400">Contact</a>
+        </nav>
+        {% if username %}
+        <div class="flex items-center space-x-4 text-sm">
+            <span class="text-black">Hello, {{ username }}</span>
+            <a href="{{ url_for('logout') }}" class="px-4 py-2 bg-red-500 text-white rounded-lg hover:bg-red-600 transition">
+                Logout
+            </a>
+        </div>
+        {% endif %}
+    </header>
+
+    <div class="container mx-auto px-6 py-12">
+        <div class="bg-white/70 backdrop-blur-sm p-8 rounded-lg shadow-lg max-w-2xl mx-auto">
+            <h1 class="text-3xl font-bold text-black mb-6 font-josefin">Upload Your Resume</h1>
+            <form id="predict-form" method="POST" action="/predict" enctype="multipart/form-data" class="space-y-6">
+                <div class="border-2 border-dashed border-green-400 rounded-lg p-8 text-center">
+                    <input type="file" name="resume" accept=".pdf" class="hidden" id="resume-upload">
+                    <label for="resume-upload" class="cursor-pointer">
+                        <div class="space-y-4">
+                            <div class="text-5xl">📄</div>
+                            <p class="text-black">Drop your resume here or click to upload</p>
+                            <p class="text-sm text-gray-600">PDF only. Max 2MB file size.</p>
+                            
+                        </div>
+                    </label>
+                </div>
+                <!-- display selected filename -->
+                <p id="file-name" class="mt-2 text-gray-700"></p>
+                <!-- Analyse button -->
+                <div class="text-center">
+                  <button id="analyse-btn" type="submit" class="bg-green-400 text-black font-bold py-2 px-4 rounded hover:bg-green-500" disabled>
+                    Analyse
+                  </button>
+                </div>
+            </form>
+
+            <!-- container for results -->
+            <div id="prediction-results" class="mt-6"></div>
+        </div>
+    </div>
+    <!-- AJAX prediction script -->
+    <script>
+      const form = document.getElementById('predict-form');
+      const resultsDiv = document.getElementById('prediction-results');
+      const fileInput = document.getElementById('resume-upload');
+      const analyseBtn = document.getElementById('analyse-btn');
+      const fileNameDisplay = document.getElementById('file-name');
+
+      // enable Analyse button & show filename when a file is selected
+      fileInput.addEventListener('change', () => {
+        analyseBtn.disabled = !fileInput.files.length;
+        fileNameDisplay.textContent = fileInput.files.length
+          ? fileInput.files[0].name
+          : '';
+      });
+
+      form.addEventListener('submit', async e => {
+        e.preventDefault();
+        resultsDiv.innerHTML = 'Processing...';
+        const formData = new FormData(form);
+
+        try {
+          const res = await fetch(form.action, {
+            method: 'POST',
+            body: formData
+          });
+          const data = await res.json();
+
+          if (data.success) {
+            // show only name & education (text before "ABOUT")
+            const infoText = data.text_preview.split('ABOUT')[0].trim();
+            let html = `<h2 class="text-xl font-bold mb-2">Candidate Info</h2>
+                        <p>${infoText}</p>`;
+
+            html += `<h2 class="text-xl font-bold mt-4 mb-2">Top Predictions</h2>
+                     <div class="space-y-4">`;
+            data.predictions.forEach(pred => {
+              html += `<div class="p-4 border rounded">
+                         <h3 class="font-semibold">${pred.role} (${pred.probability.toFixed(1)}%)</h3>
+                         <p class="mt-2 italic">${pred.llm_reason}</p>
+                       </div>`;
+            });
+            html += `</div>`;
+
+            html += `<h2 class="text-xl font-bold mt-4 mb-2">LLM Analysis</h2>
+                     <pre class="bg-gray-100 p-4 rounded whitespace-pre-wrap break-words max-h-72 overflow-auto">
+${data.llm_analysis.analysis}
+                     </pre>`;
+
+            resultsDiv.innerHTML = html;
+          } else {
+            resultsDiv.innerHTML = `<span class="text-red-600">${data.error || 'Error'}</span>`;
+          }
+        } catch (err) {
+          console.error(err);
+          resultsDiv.innerHTML = `<span class="text-red-600">Submission failed.</span>`;
+        }
+      });
+    </script>
+</body>
+</html>

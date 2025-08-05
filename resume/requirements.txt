@@ -1,0 +1,11 @@
+flask==2.0.1
+
+werkzeug==2.0.1
+openai
+pandas
+numpy
+scikit-learn
+xgboost
+sentence-transformers
+PyMuPDF
+python-dotenv

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Resume Checker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .font-josefin { font-family: 'Josefin Sans', sans-serif; }
+        .font-dm { font-family: 'DM Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-purple-100 to-green-50 font-dm min-h-screen">
+    <!-- Navigation Bar -->
+    <header class="flex justify-between items-center px-6 py-4 bg-purple-100/70 backdrop-blur-sm shadow-sm">
+        <div class="flex items-center space-x-1">
+            <a href="/" class="flex items-center space-x-1">
+                <img src="https://enhancv.com/favicon.ico" alt="Logo" class="w-5 h-5" />
+                <span class="text-black font-bold font-josefin">Enhancv</span>
+            </a>
+        </div>
+        <nav class="hidden md:flex space-x-6 text-sm text-black">
+            <a href="/" class="hover:text-green-400">Home</a>
+            <a href="/about" class="hover:text-green-400">About</a>
+            <a href="/contact" class="hover:text-green-400 font-bold">Contact</a>
+        </nav>
+        <div class="flex items-center space-x-2">
+            {% if username %}
+                <span class="text-black text-sm">Hello, {{ username }}</span>
+                <a href="{{ url_for('logout') }}" class="px-4 py-1 bg-red-500 text-white rounded-lg hover:bg-red-600 transition text-sm">Logout</a>
+            {% else %}
+                <a href="/login" class="border border-purple-500 text-black px-3 py-1 rounded text-sm hover:bg-purple-50 font-dm">Sign in</a>
+                <a href="/signup" class="bg-green-400 text-black px-4 py-1 text-sm rounded hover:bg-green-500 font-dm">Get Started</a>
+            {% endif %}
+        </div>
+    </header>
+
+    <div class="container mx-auto px-6 py-12">
+        <div class="bg-white/70 backdrop-blur-sm p-8 rounded-lg shadow-lg max-w-md mx-auto">
+            <h1 class="text-3xl font-bold text-black mb-6 font-josefin">Contact Us</h1>
+            {% if message_sent %}
+                <div class="mb-4 p-4 bg-green-100 border border-green-400 text-green-700 rounded">
+                    Thank you for contacting us! We will get back to you soon.
+                </div>
+            {% endif %}
+            <form id="contact-form" method="POST" action="/contact">
+                <div class="mb-4">
+                    <label class="block text-black text-sm font-bold mb-2" for="name">Name</label>
+                    <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" type="text" name="name" required>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-black text-sm font-bold mb-2" for="email">Email</label>
+                    <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" type="email" name="email" required>
+                </div>
+                <div class="mb-6">
+                    <label class="block text-black text-sm font-bold mb-2" for="message">Message</label>
+                    <textarea class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" name="message" rows="4" required></textarea>
+                </div>
+                <button id="submit-btn" class="bg-green-400 text-black font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline hover:bg-green-500 w-full flex items-center justify-center gap-2" type="submit">
+                    <span id="submit-btn-text">Send Message</span>
+                    <svg id="spinner" class="animate-spin h-5 w-5 text-black hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                      <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                      <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8z"></path>
+                    </svg>
+                </button>
+            </form>
+            <div id="contact-success" class="hidden mb-4 p-4 bg-green-100 border border-green-400 text-green-700 rounded">
+                Thank you for contacting us! We will get back to you soon.
+            </div>
+            <!-- Grand Popup -->
+            <div id="grand-popup" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50 hidden">
+                <div id="grand-popup-content" class="bg-white rounded-lg shadow-2xl p-12 flex flex-col items-center">
+                    <svg id="grand-success" class="h-24 w-24 text-green-500 mb-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="white"/>
+                        <path stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M8 12l3 3 5-5"/>
+                    </svg>
+                    <svg id="grand-error" class="h-24 w-24 text-red-500 mb-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="white"/>
+                        <path stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M8 8l8 8M16 8l-8 8"/>
+                    </svg>
+                    <div id="grand-message" class="text-3xl font-bold text-center"></div>
+                    <button id="grand-close" class="mt-8 px-8 py-3 bg-green-500 text-white text-xl rounded-lg hover:bg-green-600 transition">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+  const contactForm = document.getElementById('contact-form');
+  const successDiv = document.getElementById('contact-success');
+  const submitBtn = document.getElementById('submit-btn');
+  const submitBtnText = document.getElementById('submit-btn-text');
+  const spinner = document.getElementById('spinner');
+  const grandPopup = document.getElementById('grand-popup');
+  const grandMessage = document.getElementById('grand-message');
+  const grandSuccess = document.getElementById('grand-success');
+  const grandError = document.getElementById('grand-error');
+  const grandClose = document.getElementById('grand-close');
+
+  contactForm.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    // Show spinner
+    submitBtnText.textContent = "Sending...";
+    spinner.classList.remove('hidden');
+    submitBtn.disabled = true;
+
+    const formData = new FormData(contactForm);
+    try {
+      const res = await fetch(contactForm.action, {
+        method: 'POST',
+        body: formData
+      });
+      const data = await res.json();
+      spinner.classList.add('hidden');
+      submitBtnText.textContent = "Send Message";
+      submitBtn.disabled = false;
+      if (data.success) {
+        contactForm.reset();
+        contactForm.style.display = 'none';
+        // Show grand popup success
+        grandSuccess.classList.remove('hidden');
+        grandError.classList.add('hidden');
+        grandMessage.textContent = "Thank you for contacting us! We will connect you back soon.";
+        grandPopup.classList.remove('hidden');
+      } else {
+        // Show grand popup error
+        grandSuccess.classList.add('hidden');
+        grandError.classList.remove('hidden');
+        grandMessage.textContent = (data.error || "Failed to send message.").toUpperCase();
+        grandPopup.classList.remove('hidden');
+      }
+    } catch (err) {
+      spinner.classList.add('hidden');
+      submitBtnText.textContent = "Send Message";
+      submitBtn.disabled = false;
+      // Show grand popup error
+      grandSuccess.classList.add('hidden');
+      grandError.classList.remove('hidden');
+      grandMessage.textContent = "SUBMISSION FAILED.";
+      grandPopup.classList.remove('hidden');
+    }
+  });
+
+  grandClose.addEventListener('click', function() {
+    grandPopup.classList.add('hidden');
+    // Optionally reload the page or show the form again
+    contactForm.style.display = '';
+    successDiv.classList.add('hidden');
+  });
+</script>
+</body>
+</html>
